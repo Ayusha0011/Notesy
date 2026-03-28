@@ -1,0 +1,22 @@
+# Python virtual environments
+venv/
+notesyenv/
+torch-env/
+virtual/
+backend/virtual/
+
+# Python cache
+__pycache__/
+*.pyc
+instance/
+
+# Environment secrets
+.env
+*.env
+
+# Node
+node_modules/
+
+# Large data folders
+backend/nltk_data/
+data/

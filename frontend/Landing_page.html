@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome to Notesy</title>
+  <script src="Landing_page.js" defer></script>
+<link rel="icon" href="images/Notesy.png" type="image/png">
+<link href="notesy.css" rel="stylesheet">
+</head>
+
+<body>
+  <nav class="navbar" id = "mynavbar">
+    <div class="logo">Notesy</div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">MCQ</a></li>
+      <li><a href="#">Flashcard</a></li>
+    <li class="todo-wrapper">
+  <a href="#" onclick="toggleTodo()">To-Do List</a>
+  <div class="todo-container" id="todoContainer">
+    <div class="todo-header">
+      <h2>ToDo List 𓂃🖊</h2>
+    </div>
+    <div class="todo-input">
+      <input type="text" id="taskInput" placeholder="Enter a task" />
+      <input type="datetime-local" id="deadlineInput" />
+      <button onclick="addTask()">Add Task</button>
+    </div>
+    <ul id="taskList"></ul>
+  </div>
+</li>
+
+     
+      <li id ="time">12:00:00</li>
+       <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+    <i class="fa fa-bars"></i>
+  </a>
+
+    </ul>
+  </nav>
+
+  <main class="upload-section">
+    <h2>Upload a File</h2>
+    <input type="file" id="fileUpload">
+    <div class="button-group">
+      <button>Generate Summary</button>
+      <button>Generate Note</button>
+    </div>
+  </main>
+</body>
+  
+</body>
+</html>
